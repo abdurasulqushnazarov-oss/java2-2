@@ -71,5 +71,3 @@ function uchburchakTomon(tomon1, tomon2) {
 function qoldiq(son1, son2) {
   return (son1 % son2) / 10;
 }
-
-console.log(qoldiq(23, 2));
