@@ -1,3 +1,13 @@
+//1-masala
+
+function sonYigindisi(x, y) {
+  return x + y;
+}
+
+console.log(sonYigindisi(7, 54));
+
+//==============================================================
+
 // 2-masala
 function secund(minute) {
   return minute * 60;
@@ -151,11 +161,3 @@ console.log(twoNumbers(25, 36));
 //==================================================
 
 //20-masala
-
-function printArray(number1){
-  for(i=1,i<=number1, i++) {
-   
-    
-  }
-return i
-}
