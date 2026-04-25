@@ -161,3 +161,8 @@ console.log(twoNumbers(25, 36));
 //==================================================
 
 //20-masala
+function oyoqlar(tovuq, qoy, sigir) {
+  return tovuq * 2 + qoy * 4 + sigir * 4;
+}
+
+console.log(oyoqlar(2, 3, 1));
